@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Index.html</title>
+</head>
+
+<body>
+
+
+    <div class="main-wrapper">
+        <div class="main-container">
+            <header>
+                <h1 class="title-heading">Britney Spears</h1>
+            </header>
+
+            <div class="tabs-master" data-current="Tab 1" data-easing="ease" data-duration-in="300"
+                data-duration-out="100">
+                <div class="tab">
+                    <button class="tablinks" id="defaultOpen" onclick="openTab(event, 'tab-1')">About</button>
+                    <button class="tablinks" onclick="openTab(event, 'tab-2')">Blog</button>
+                </div>
+
+                <!-- Tab content -->
+                <div id="tab-1" class="tabcontent">
+                    <!-- this text section will appear before the infobox -->
+                    <div class="article-section">
+                        <p class="breadText">
+                            Britney Jean Spears (born December 2, 1981) is an American singer. Referred to as the
+                            "Princess of Pop", she is widely regarded as one of the most culturally significant figures
+                            of the 21st century. Known for her energetic stage performances and distinctive vocal style,
+                            she is credited for helping revive the teen pop genre.
+                        </p>
+                    </div>
+
+                    <!-- infobox with image and bio -->
+                    <div class="infobox">
+                        <div class="infobox-heading-wrapper">
+                            <h3 class="infobox-heading">Britney Spears</h3>
+                        </div>
+                        <div class="infobox-image-wrapper">
+                            <img class="infobox-image" src="/images/britney-2003.jpg"></img>
+                            <p class="image-description">image description</p>
+                        </div>
+                        <div class="bio-wrapper">
+                            <p class="bio-title">Born</p>
+                            <div class="bio-text-wrapper">
+                                <p class="bio-text">
+                                    Britney Jean Spears <br>
+                                    December 2, 1981 <br>
+                                    (age 44) <br>
+                                    McComb, Mississippi, US <br>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="bio-wrapper">
+                            <p class="bio-title">Occupations</p>
+                            <div class="bio-text-wrapper">
+                                <p class="bio-text">
+                                    Description ex <br>
+                                    Line two <br>
+                                </p>
+                                <p class="bio-text">
+                                    Example demo <br>
+                                    This is an extra line <br>
+                                </p>
+                                <p class="bio-text">
+                                    Ad infiinitum <br>
+                                    you could add a third one <br>
+                                    wow amazing<br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end of infobox -->
+
+                    <div class="article-section">
+                        <p class="breadText">
+                            Spears developed an interest in music from an early age and began her professional career in
+                            1992 as a cast member for the Ruthless! musical and the final two seasons of The All-New
+                            Mickey Mouse Club television series. After signing with Jive Records in 1997, Spears
+                            achieved global stardom with her debut single, "...Baby One More Time", which reached number
+                            one on the US Billboard Hot 100 and became one of the best-selling singles in history...
+                        </p>
+                    </div>
+                    <div class="article-section">
+                        <h2 class="sub-heading">Early Life</h2>
+                        <p class="breadText">
+                            Born in the Bible Belt, where socially conservative evangelical Protestantism is a
+                            particularly strong religious influence,she was baptized as a Southern Baptist and sang
+                            in a church choir as a child. As an adult, she studied Kabbalist teachings. On August
+                            5, 2021, Spears announced that she had converted to Catholicism. Her mother and sister are
+                            also Catholic. However, in September 2022, after Spears's ex-husband, Kevin Federline,
+                            and youngest son did an interview defending her father's actions during her conservatorship,
+                            she stated: "I don't believe in God anymore because of the way my children and my family
+                            have treated me. There is nothing to believe in anymore. I'm an atheist y'all."
+                        </p>
+                    </div>
+
+                    <div class="article-section">
+                        <h2 class="sub-heading">Concerts and residencies</h2>
+                        <h3 class="sub-sub-heading">Tours</h3>
+                        <ul>
+                            <li>...Baby One More Time Tour (1999)</li>
+
+                            <li>(You Drive Me) Crazy Tour (2000)</li>
+                            <li>Oops!... I Did It Again Tour (2000–2001)</li>
+                            <li>Dream Within a Dream Tour (2001–2002)</li>
+                            <li>The Onyx Hotel Tour (2004)</li>
+                            <li>The M+M's Tour (2007)</li>
+                            <li>The Circus Starring Britney Spears (2009)</li>
+                            <li>Femme Fatale Tour (2011)</li>
+                            <li>Britney: Live in Concert (2017)</li>
+                            <li>Piece of Me Tour (2018)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="tab-2" class="tabcontent">
+                    <div class="article-section">
+                        <p class="breadText">Nothing here yet...</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="javascript.js"></script>
+    <script>
+        document.getElementById("defaultOpen").click();
+    </script>
+</body>
+
+</html>

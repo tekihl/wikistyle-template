@@ -1,0 +1,252 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 14px;
+    line-height: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #333;
+}
+
+h1 {
+    font-size: 28px;
+    line-height: 39px;
+    font-weight: 400;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h2 {
+    font-size: 20px;
+    line-height: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+}
+
+ul {
+    font-size: 14px;
+    line-height: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    padding-left: 15px;
+}
+
+.title-heading {
+    border-bottom: 1px solid gray;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 850px;
+    padding: 15px;
+    padding-top: 38px;
+    padding-bottom: 50px;
+}
+
+/* Style the tab */
+.tab {
+    display: flex;
+    gap: 10px;
+    overflow: hidden;
+    margin: 10px 0px;
+    border-bottom: 1px solid gray;
+}
+
+/* Style the buttons that are used to open the tab content */
+.tab button {
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 9px 5px 5px 5px;
+    transition: 0.3s;
+    font-size: 17px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    border-bottom: 2px solid rgba(255, 255, 255, 0);
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+    cursor: pointer;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+
+    border-bottom: 2px solid black;
+}
+
+/* Style the tab content */
+.tabcontent {
+    display: none;
+}
+
+.tabcontent {
+    animation: fadeEffect 0.5s;
+    /* Fading effect takes 1 second */
+}
+
+/* Go from zero to full opacity */
+@keyframes fadeEffect {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.article-section {
+    display: flow-root;
+    padding-top: 15px;
+}
+
+.breadText {
+    padding: 0px 7px 7px 0px;
+    font-size: 14px;
+    line-height: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: black;
+}
+
+
+.infobox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    float: right;
+    margin: 20px 0px 0px 15px;
+    padding: 4px 10px 25px 10px;
+    border: 1px solid black;
+    background-color: #e6e6e645;
+}
+
+.infobox-heading-wrapper {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 5px 5px 4px 0px;
+    text-align: center;
+    width: 100%;
+}
+
+.infobox-image-wrapper {
+    padding: 5px;
+    text-align: center;
+    margin-bottom: 14px;
+    width: 100%;
+}
+
+.infobox-image {
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+.image-description {
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.bio-wrapper {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+
+}
+
+.bio-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.bio-title {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: black;
+    width: 30%;
+
+}
+
+.bio-text {
+    font-size: 12px;
+    line-height: 16px;
+}
+
+
+.sub-heading {
+    border-bottom: 1px solid gray;
+    margin-bottom: 5px;
+}
+
+.sub-sub-heading {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+@media screen and (max-width: 600px) {
+
+    .infobox {
+        width: 100%;
+    }
+
+    .infobox-image {
+        width: 80%;
+        margin-bottom: 0px;
+    }
+
+    .infobox {
+        padding: 0px;
+        border: 1px solid #c9c9c9;
+
+    }
+
+    .infobox-heading-wrapper {
+        margin: 0px;
+        padding: 15px 10px 15px 10px;
+        border-bottom: 1px solid #c9c9c9;
+    }
+
+    .infobox-image-wrapper {
+        padding: 8px;
+        border-bottom: 1px solid #c9c9c9;
+    }
+
+    .bio-wrapper {
+        padding: 10px;
+        border-bottom: 1px solid #c9c9c9;
+    }
+
+    .image-description {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .breadText {
+        line-height: 22px;
+    }
+
+    ul {
+        line-height: 22px;
+    }
+}
